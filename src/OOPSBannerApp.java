@@ -1,21 +1,46 @@
 public class OOPSBannerApp {
+    // Static method for letter O
+    public static String[] getO() {
+        return new String[]{
+                " *** ",
+                "*   *",
+                "*   *",
+                "*   *",
+                " *** "
+        };
+    }
+
+    // Static method for letter P
+    public static String[] getP() {
+        return new String[]{
+                "**** ",
+                "*   *",
+                "**** ",
+                "*    ",
+                "*    "
+        };
+    }
+
+    // Static method for letter S
+    public static String[] getS() {
+        return new String[]{
+                " ****",
+                "*    ",
+                " *** ",
+                "    *",
+                "**** "
+        };
+    }
 
     public static void main(String[] args) {
 
-        // Array declaration + initialization in single statement
-        String[] banner = {
-                String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*"),
-                String.join("", "*", " ", " ", "WELCOME", " ", " ", "*"),
-                String.join("", "*", " ", " ", "TO", " ", " ", "*"),
-                String.join("", "*", " ", "OOPS", " ", "BANNER", " ", "APP", " ", "*"),
-                String.join("", "*", " ", "UC5", " ", "VERSION", " ", "*"),
-                String.join("", "*", " ", "ARRAY INITIALISATION", " ", "*"),
-                String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*")
-        };
+        String[] O = getO();
+        String[] P = getP();
+        String[] S = getS();
 
-        // Enhanced for-loop
-        for (String line : banner) {
-            System.out.println(line);
+        // Combine patterns row by row
+        for (int i = 0; i < O.length; i++) {
+            System.out.println(O[i] + "  " + P[i] + "  " + S[i]);
         }
     }
 }
